@@ -9,6 +9,6 @@ Welcome to my 1DV607 Workshop 2 wiki!
 * [Try it](http://ej.3space.info/WS3/index.php)
 
 * [Use cases](https://github.com/ej222ru/1DV608_PROJ/blob/master/UseCases.pdf)
-* [Test cases]()
+* [Test cases](https://github.com/ej222ru/1DV608_PROJ/blob/master/TestCases.pdf)
 
 

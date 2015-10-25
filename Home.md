@@ -1,8 +1,6 @@
 Welcome to the 1DV608_PROJ wiki!
 
-Welcome to my 1DV607 Workshop 2 wiki!
-
-**>>>Latest news<<<**
+* [TGame rules](GameRules)
 
 
 

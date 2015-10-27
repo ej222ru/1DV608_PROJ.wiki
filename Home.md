@@ -1,4 +1,4 @@
-Welcome to the 1DV608_PROJ wiki!
+Welcome to Erland Jönsson 1DV608_PROJ wiki!
 
 The 15 puzzle - The ultimate challenge
 

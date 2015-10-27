@@ -4,7 +4,7 @@ Welcome to Erland Jönsson 1DV608_PROJ wiki!
 * Dev env:       NetBeans 8.0.2 and  PHP 5.6
 * Design:        MVC
 
-The 15 puzzle - The ultimate challenge
+_**The 15 puzzle - The ultimate challenge**_
 
 * [Game rules](Game rules)
 * [Try it](http://ej.3space.info/WS3/index.php) ------ (http://ej.3space.info/WS3/index.php)
